@@ -1,4 +1,5 @@
 # Project: RetroGames' Super Mario EKS Deployment
+![Super Mario](https://imgur.com/Njqsei9.gif)  
 
 **Company:** RetroGames Inc.  
 **Role:** Cloud/DevOps Engineer  
