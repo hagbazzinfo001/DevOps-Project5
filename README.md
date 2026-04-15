@@ -154,3 +154,10 @@ Submit a single Google Document, uploaded to google drive and Viewer privilege s
 | **Core: Serverless** | S3 Bucket triggers Lambda; Lambda logs successfully to CloudWatch. | 10% |
 | **Core: CI/CD** | Pipeline successfully Plans on PR and Applies on Merge. | 10% |
 | **Bonus** | Advanced Monitoring (Prometheus) and/or Advanced Networking (ALB/HTTPS). | 15% |
+
+*Author: Owolabi Agbabiaka (Cloud & DevOps Engineer)*
+
+
+
+
+
